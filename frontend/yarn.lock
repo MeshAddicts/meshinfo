@@ -3820,12 +3820,12 @@ __metadata:
   linkType: hard
 
 "react-virtuoso@npm:^4.18.3":
-  version: 4.18.25
-  resolution: "react-virtuoso@npm:4.18.25"
+  version: 4.18.26
+  resolution: "react-virtuoso@npm:4.18.26"
   peerDependencies:
     react: ">=16 || >=17 || >= 18 || >= 19"
     react-dom: ">=16 || >=17 || >= 18 || >=19"
-  checksum: 10c0/2fa64cb333601a90f93f16a494cfe2df958626dfdee51a639fb8c51713ea12bd3e7fb8b6f213d2732ac68f571c7568da0913ac794ea6a4845e0ad658ae3e2b32
+  checksum: 10c0/dfad68093497054104b6929f84ab9d919c007050be55f9c1f4b9b7778f90fc0b2923411afdbe413ea33961e74b07a3259793121cee318af060e623bdf30bc149
   languageName: node
   linkType: hard
 
