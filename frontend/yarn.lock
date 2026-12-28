@@ -3794,12 +3794,12 @@ __metadata:
   linkType: hard
 
 "react-virtuoso@npm:^4.18.3":
-  version: 4.18.27
-  resolution: "react-virtuoso@npm:4.18.27"
+  version: 4.18.28
+  resolution: "react-virtuoso@npm:4.18.28"
   peerDependencies:
     react: ">=16 || >=17 || >= 18 || >= 19"
     react-dom: ">=16 || >=17 || >= 18 || >=19"
-  checksum: 10c0/13bc2f54a8b7dff884d6bfaba0827e278db88f0dde41c9f985bbecb8e91c71a2b73db9800e7c7e76b05ea6ee19f95c6932bb80db85c0676e3c9944aa4cc3e48d
+  checksum: 10c0/b0e10704da5e001f943fbea2e79432fe3711ca1498c0df1cf522e31da79af184258dcfc3f05625c35f1058204c6c9f3fcd13255e4fbe98254defd432df457eb4
   languageName: node
   linkType: hard
 
